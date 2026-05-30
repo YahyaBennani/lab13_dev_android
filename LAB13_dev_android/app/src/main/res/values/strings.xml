@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">LAB13_dev_android</string>
+    <string name="new_location">Nouvelle position : Lat %.6f, Lon %.6f, Alt %.2f, Précision %.2fm</string>
+</resources>
